@@ -1,11 +1,13 @@
 {
   "name": "bank-exchange-rates",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bank exchange rates API for Node.js and browsers: live buy and sell rates from 1,219 commercial banks in 124 countries (TT, cash and card boards), with spread and the official central bank rate. TypeScript, zero dependencies.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -67,7 +69,9 @@
     "url": "git+https://github.com/AllRates-Today/bank-exchange-rates.git"
   },
   "bugs": "https://github.com/AllRates-Today/bank-exchange-rates/issues",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "tsup": "^9.0.0",
     "typescript": "^5.0.0"
