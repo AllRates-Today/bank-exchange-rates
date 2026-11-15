@@ -1,0 +1,75 @@
+{
+  "name": "bank-exchange-rates",
+  "version": "1.0.0",
+  "description": "Bank exchange rates API for Node.js and browsers: live buy and sell rates from 1,219 commercial banks in 124 countries (TT, cash and card boards), with spread and the official central bank rate. TypeScript, zero dependencies.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "catalog": "node scripts/gen-catalog.mjs",
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "bank exchange rates",
+    "bank exchange rate",
+    "bank exchange rate api",
+    "bank rates",
+    "bank-rates",
+    "commercial bank rates",
+    "bank buy sell rates",
+    "buying rate",
+    "selling rate",
+    "buy sell rate",
+    "forex rates",
+    "foreign exchange rates",
+    "tt rate",
+    "telegraphic transfer rate",
+    "cash exchange rate",
+    "currency notes rate",
+    "remittance rates",
+    "exchange rate today",
+    "bank fx rates",
+    "exchange rate spread",
+    "exchange-rate",
+    "exchangerate",
+    "exchange rate",
+    "exchange rates",
+    "exchange-rates-api",
+    "currency",
+    "currency-api",
+    "currency-exchange-rates",
+    "forex",
+    "forex-api",
+    "fx",
+    "sbi exchange rate",
+    "hsbc exchange rate",
+    "dbs exchange rate",
+    "emirates nbd exchange rate",
+    "central bank rate",
+    "allratestoday"
+  ],
+  "author": "AllRatesToday <https://allratestoday.com>",
+  "license": "MIT",
+  "homepage": "https://allratestoday.com/bank-exchange-rate-api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AllRates-Today/bank-exchange-rates.git"
+  },
+  "bugs": "https://github.com/AllRates-Today/bank-exchange-rates/issues",
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "tsup": "^9.0.0",
+    "typescript": "^5.0.0"
+  }
+}
