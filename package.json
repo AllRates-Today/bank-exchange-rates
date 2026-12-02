@@ -1,7 +1,7 @@
 {
   "name": "bank-exchange-rates",
   "version": "1.0.1",
-  "description": "Bank exchange rates API for Node.js and browsers: live buy and sell rates from 1,219 commercial banks in 124 countries (TT, cash and card boards), with spread and the official central bank rate. TypeScript, zero dependencies.",
+  "description": "Bank exchange rates API for Node.js and browsers: live buy and sell rates from 1,223 commercial banks in 124 countries (TT, cash and card boards), with spread and the official central bank rate. TypeScript, zero dependencies.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",

@@ -1,11 +1,11 @@
-# Bank Exchange Rates API: buy and sell rates from <!-- n:banks -->1,219<!-- /n --> commercial banks
+# Bank Exchange Rates API: buy and sell rates from <!-- n:banks -->1,223<!-- /n --> commercial banks
 
 [![npm version](https://img.shields.io/npm/v/bank-exchange-rates.svg)](https://www.npmjs.com/package/bank-exchange-rates)
 [![license](https://img.shields.io/npm/l/bank-exchange-rates.svg)](https://github.com/AllRates-Today/bank-exchange-rates/blob/main/LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](https://www.npmjs.com/package/bank-exchange-rates)
-[![banks](https://img.shields.io/badge/banks-1%2C219-1b7a40.svg)](https://allratestoday.com/bank-exchange-rate-api/bank-codes/)
+[![banks](https://img.shields.io/badge/banks-1%2C223-1b7a40.svg)](https://allratestoday.com/bank-exchange-rate-api/bank-codes/)
 
-**Live bank exchange rates for Node.js and browsers.** Get the buying rate and selling rate that each commercial bank shows on its own website (telegraphic transfer, cash notes and card boards) for <!-- n:banks -->1,219<!-- /n --> banks in <!-- n:countries -->124<!-- /n --> countries. Every row comes with the spread and the central bank's official rate for the same currency.
+**Live bank exchange rates for Node.js and browsers.** Get the buying rate and selling rate that each commercial bank shows on its own website (telegraphic transfer, cash notes and card boards) for <!-- n:banks -->1,223<!-- /n --> banks in <!-- n:countries -->124<!-- /n --> countries. Every row comes with the spread and the central bank's official rate for the same currency.
 
 One API key covers SBI, HDFC, HSBC, DBS, Emirates NBD, Barclays, Commonwealth Bank, Bank of America, Deutsche Bank, Sparkassen and over a thousand other banks. Use it to compare bank exchange rates, track remittance rates, show "exchange rate today" boards, or audit what a bank charged against the official rate.
 
@@ -13,7 +13,7 @@ One API key covers SBI, HDFC, HSBC, DBS, Emirates NBD, Barclays, Commonwealth Ba
 
 ## 🚀 Features
 
-- 🏦 **<!-- n:banks -->1,219<!-- /n --> commercial banks, <!-- n:countries -->124<!-- /n --> countries:** India, UAE, Singapore, Hong Kong, the UK, the US, Germany, Australia, Sri Lanka, Pakistan, the Philippines, Vietnam and more
+- 🏦 **<!-- n:banks -->1,223<!-- /n --> commercial banks, <!-- n:countries -->124<!-- /n --> countries:** India, UAE, Singapore, Hong Kong, the UK, the US, Germany, Australia, Sri Lanka, Pakistan, the Philippines, Vietnam and more
 - 💱 **Buy and sell rates:** what the bank pays you and what it charges you, per 1 unit of foreign currency, in the local currency
 - 📊 **Spread and official rate:** `spread_pct`, the central bank's `official` rate and `vs_official_pct` on every row
 - 🕐 **Read hourly** from each bank's own page, with the bank's last-updated stamp and our capture time
@@ -134,7 +134,7 @@ Invalid codes are rejected before any request is sent.
 
 ## 🏦 Banks covered
 
-<!-- n:banks -->1,219<!-- /n --> commercial banks in <!-- n:countries -->124<!-- /n --> countries. Each link opens that bank's live exchange rate page.
+<!-- n:banks -->1,223<!-- /n --> commercial banks in <!-- n:countries -->124<!-- /n --> countries. Each link opens that bank's live exchange rate page.
 
 <!-- banks:start -->
 
@@ -2067,7 +2067,7 @@ Invalid codes are rejected before any request is sent.
 </details>
 
 <details>
-<summary><b>Tanzania</b> (<code>tz</code>, TZS): 10 banks</summary>
+<summary><b>Tanzania</b> (<code>tz</code>, TZS): 14 banks</summary>
 
 | Bank | Bank code | Live rates |
 |---|---|---|
@@ -2076,7 +2076,11 @@ Invalid codes are rejected before any request is sent.
 | Bank of Baroda (Tanzania) | `barodatz` | [Baroda Tanzania exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/barodatz/) |
 | CRDB Bank | `crdb` | [CRDB exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/crdb/) |
 | DCB Commercial Bank | `dcbtz` | [DCB exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/dcbtz/) |
+| Exim Bank Tanzania | `eximtz` | [Exim Tanzania exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/eximtz/) |
+| KCB Bank Tanzania | `kcbtz` | [KCB Tanzania exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/kcbtz/) |
 | Mkombozi Commercial Bank | `mkombozi` | [Mkombozi exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/mkombozi/) |
+| Mwanga Hakika Bank | `mhbtz` | [Mwanga Hakika exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/mhbtz/) |
+| National Bank of Commerce (Tanzania) | `nbctz` | [NBC exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/nbctz/) |
 | NMB Bank | `nmb` | [NMB exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/nmb/) |
 | People’s Bank of Zanzibar | `pbztz` | [PBZ exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/pbztz/) |
 | Stanbic Bank Tanzania | `stanbictz` | [Stanbic Tanzania exchange rate today](https://allratestoday.com/bank-exchange-rate-api/tz/stanbictz/) |
