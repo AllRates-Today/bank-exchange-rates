@@ -2360,7 +2360,7 @@ Missing a bank? [Request it](https://allratestoday.com/contact/).
 ## 🌍 More from AllRatesToday
 
 - [Bank Exchange Rate API](https://allratestoday.com/bank-exchange-rate-api/): live bank boards, country by country
-- [Central bank official rates](https://allratestoday.com/central-bank-rates-api/): 141 central banks and 68 tax and customs authorities
+- [Central bank official rates](https://allratestoday.com/central-bank-rates-api/): 141 central banks and 68 [tax and customs authorities](https://allratestoday.com/tax-authority-rates-api/)
 - [Real-time mid-market rates](https://allratestoday.com/exchange-rate-api/): 160+ currencies, updated every 60 seconds
 - [@allratestoday/sdk](https://www.npmjs.com/package/@allratestoday/sdk): the full SDK (mid-market, official and bank rates)
 - [bank-exchange-rates-mcp](https://www.npmjs.com/package/bank-exchange-rates-mcp): these bank rates as an MCP server for Claude, Cursor and other AI agents ([GitHub](https://github.com/AllRates-Today/bank-exchange-rates-mcp))
