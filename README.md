@@ -1,5 +1,7 @@
 # Bank Exchange Rates API: buy and sell rates from <!-- n:banks -->1,223<!-- /n --> commercial banks
 
+English | [简体中文](./README-zh-CN.md)
+
 [![npm version](https://img.shields.io/npm/v/bank-exchange-rates.svg)](https://www.npmjs.com/package/bank-exchange-rates)
 [![license](https://img.shields.io/npm/l/bank-exchange-rates.svg)](https://github.com/AllRates-Today/bank-exchange-rates/blob/main/LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](https://www.npmjs.com/package/bank-exchange-rates)
