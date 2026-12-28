@@ -19,7 +19,7 @@ One API key covers SBI, HDFC, HSBC, DBS, Emirates NBD, Barclays, Commonwealth Ba
 - 💱 **Buy and sell rates:** what the bank pays you and what it charges you, per 1 unit of foreign currency, in the local currency
 - 📊 **Spread and official rate:** `spread_pct`, the central bank's `official` rate and `vs_official_pct` on every row
 - 🕐 **Read hourly** from each bank's own page, with the bank's last-updated stamp and our capture time
-- 📅 **Past days:** the stored board for any day in the last ~400 days; full daily history on paid plans
+- 📅 **Past days:** the stored board for any day in the last ~400 days; full daily history from the Medium plan up
 - 🔎 **Offline bank catalog:** list countries and bank codes, or search by name, with no request
 - 🏆 **`compare()`:** every bank in a country for one currency, best rate first
 - 🪶 **Zero dependencies**, TypeScript types, ESM and CommonJS, Node.js 18+ and browsers
@@ -70,7 +70,7 @@ new BankExchangeRates({ apiKey, baseUrl?, timeout?, fetch? })
 | `country(cc)` | `GET /api/v1/bank-rates/{cc}` | Latest boards from every covered bank in the country |
 | `bank(cc, bank, { date? })` | `GET /api/v1/bank-rates/{cc}/{bank}` | One bank's full board, latest or for a past day |
 | `rate(cc, bank, ccy, { date? })` | `GET /api/v1/bank-rates/{cc}/{bank}?ccy=` | One bank, one currency |
-| `history(cc, bank, ccy, { from?, to? })` | `GET /api/v1/bank-rates/{cc}/{bank}/history` | Daily buy/sell rows (paid plans) |
+| `history(cc, bank, ccy, { from?, to? })` | `GET /api/v1/bank-rates/{cc}/{bank}/history` | Daily buy/sell rows (Medium plan and up) |
 | `compare(cc, ccy, { side? })` | one `country()` call | Banks sorted best first: lowest `sell` or highest `buy` |
 
 Codes are lowercase country codes (ISO 3166, e.g. `in`, `sg`, `gb`) and bank codes (e.g. `sbi`, `dbs`, `hsbchk`). Find them with the catalog functions below or on the [bank codes page](https://allratestoday.com/bank-exchange-rate-api/bank-codes/).
@@ -128,7 +128,7 @@ try {
 |---|---|
 | 400 | Bad code, currency or date |
 | 401 | Missing or invalid API key |
-| 403 | Your plan does not include this call (history ranges need a paid plan) |
+| 403 | Your plan does not include this call (history ranges need the Medium plan or higher) |
 | 404 | Country, bank or day not covered |
 | 429 | Quota or rate limit reached |
 

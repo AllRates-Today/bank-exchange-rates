@@ -197,7 +197,7 @@ type DateLike = string | Date;
 
 /**
  * Client for the Bank Exchange Rate API. Needs an API key; the free key works
- * for latest boards and single past days. History ranges need a paid plan.
+ * for latest boards and single past days. History ranges need the Medium plan or higher.
  *
  * ```ts
  * import { BankExchangeRates } from 'bank-exchange-rates';
@@ -244,7 +244,7 @@ export class BankExchangeRates {
     return this.get(`/api/v1/bank-rates/${cc(countryCode)}/${code(bankCode)}`, params);
   }
 
-  /** Daily buy/sell history for one bank and currency (paid plans). Defaults to the last year. */
+  /** Daily buy/sell history for one bank and currency (Medium plan and up). Defaults to the last year. */
   async history(
     countryCode: string,
     bankCode: string,

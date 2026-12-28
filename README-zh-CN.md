@@ -48,7 +48,7 @@ curl "https://allratestoday.com/api/v1/bank-rates/cn/boccn?ccy=USD" \
 | `country(cc)` | 某国家或地区所有银行的最新牌价 |
 | `bank(cc, bank, { date? })` | 一家银行的完整牌价，最新或某一历史日期 |
 | `rate(cc, bank, ccy, { date? })` | 一家银行的一种货币 |
-| `history(cc, bank, ccy, { from?, to? })` | 每日买入价和卖出价序列（付费套餐） |
+| `history(cc, bank, ccy, { from?, to? })` | 每日买入价和卖出价序列（Medium 及以上套餐） |
 | `compare(cc, ccy, { side? })` | 按价格从优到劣排序的银行列表 |
 
 ## 字段
