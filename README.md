@@ -2365,6 +2365,7 @@ Missing a bank? [Request it](https://allratestoday.com/contact/).
 - [Central bank official rates](https://allratestoday.com/central-bank-rates-api/): 141 central banks and 68 [tax and customs authorities](https://allratestoday.com/tax-authority-rates-api/)
 - [Real-time mid-market rates](https://allratestoday.com/exchange-rate-api/): 160+ currencies, updated every 60 seconds
 - [@allratestoday/sdk](https://www.npmjs.com/package/@allratestoday/sdk): the full SDK (mid-market, official and bank rates)
+- [bank-exchange-rates for Python](https://pypi.org/project/bank-exchange-rates/): the same client for Python, `pip install bank-exchange-rates` ([GitHub](https://github.com/AllRates-Today/bank-exchange-rates-python))
 - [bank-exchange-rates-mcp](https://www.npmjs.com/package/bank-exchange-rates-mcp): these bank rates as an MCP server for Claude, Cursor and other AI agents ([GitHub](https://github.com/AllRates-Today/bank-exchange-rates-mcp))
 - [@allratestoday/mcp-server](https://www.npmjs.com/package/@allratestoday/mcp-server): bank rates for AI agents (`get_bank_rates`)
 
