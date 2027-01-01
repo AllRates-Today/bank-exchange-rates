@@ -134,6 +134,8 @@ try {
 
 Invalid codes are rejected before any request is sent.
 
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
+
 ## 🏦 Banks covered
 
 <!-- n:banks -->1,223<!-- /n --> commercial banks in <!-- n:countries -->124<!-- /n --> countries. Each link opens that bank's live exchange rate page.
@@ -2384,5 +2386,3 @@ Missing a bank? [Request it](https://allratestoday.com/contact/).
 ## 📜 License
 
 MIT. Rates come from each named bank's public website; pages that show them need a visible link to [allratestoday.com](https://allratestoday.com).
-
-<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
